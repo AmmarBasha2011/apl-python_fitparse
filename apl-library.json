@@ -1,20 +1,20 @@
 {
-  "name": "python_fitparse",
-  "package": "python-fitparse",
-  "version": "1.0.0",
-  "title": "مكتبة python_fitparse — مكتبة fitparse للغة APL للغة APL",
-  "description": "مكتبة fitparse للغة APL. كلمات عربية للغة APL تلف حزمة fitparse.",
-  "entry": "python_fitparse_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "python-fitparse"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "python_fitparse"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-python_fitparse"
+ "name": "python_fitparse",
+ "package": "python-fitparse",
+ "version": "1.0.0",
+ "title": "مكتبة python_fitparse للغة APL",
+ "description": "مكتبة fitparse للغة APL. كلمات عربية للغة APL تلف حزمة fitparse.",
+ "entry": "python_fitparse_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "python-fitparse"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "python_fitparse"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-python_fitparse"
 }
